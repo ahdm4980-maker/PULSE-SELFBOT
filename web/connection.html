@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <title>اتصال حساب | PULSE</title>
+  <style>
+    :root{color-scheme:dark;--bg:#101522;--panel:#192235;--line:#2b3850;--muted:#aab5c8;--accent:#8b7cff;--text:#f5f7ff}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 0,#26345a 0,var(--bg) 48%);color:var(--text);font-family:Tahoma,Arial,sans-serif;display:grid;place-items:center;padding:24px}
+    main{width:min(100%,520px)}header{text-align:center;margin-bottom:26px}.logo{width:62px;height:62px;border-radius:20px;margin:0 auto 14px;display:grid;place-items:center;background:linear-gradient(135deg,#988cff,#586ee8);font-size:27px;font-weight:bold}
+    h1{font-size:26px;margin:0 0 8px}header p,.hint{color:var(--muted);line-height:1.9;font-size:14px}
+    .card{background:rgba(25,34,53,.94);border:1px solid var(--line);border-radius:20px;padding:20px;margin:14px 0}
+    .card h2{font-size:18px;margin:0 0 8px}.card p{color:var(--muted);font-size:14px;line-height:1.9;margin:0 0 16px}
+    button{width:100%;border:0;border-radius:12px;padding:14px 16px;background:var(--accent);color:white;font-size:15px;font-weight:bold;cursor:pointer}
+    button.secondary{background:#26334b;border:1px solid #43516c}.notice{border:1px solid #695b32;background:#332d20;color:#f5dfaa;border-radius:14px;padding:14px;font-size:13px;line-height:1.9;margin-top:18px}
+    #message{display:none;margin-top:14px;padding:14px;border:1px solid var(--line);border-radius:12px;line-height:1.9;color:#dce4ff;font-size:14px}
+    footer{text-align:center;color:#8390a7;font-size:12px;margin-top:20px}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo">P</div>
+    <h1>اتصال حساب تلگرام</h1>
+    <p>روش راه‌اندازی حساب خود را انتخاب کنید.</p>
+  </header>
+  <section class="card">
+    <h2>راه‌اندازی خودکار</h2>
+    <p>پس از طی‌کردن تأیید هویت در مسیر رسمی و امن تلگرام، سامانه مراحل پیکربندی اتصال را انجام می‌دهد.</p>
+    <button type="button" onclick="showInfo('automatic')">انتخاب راه‌اندازی خودکار</button>
+  </section>
+  <section class="card">
+    <h2>راه‌اندازی دستی</h2>
+    <p>راهنمای مرحله‌به‌مرحله را دنبال می‌کنید و پس از پایان، وضعیت اتصال بررسی می‌شود.</p>
+    <button class="secondary" type="button" onclick="showInfo('manual')">مشاهده راهنمای دستی</button>
+  </section>
+  <div id="message" role="status" aria-live="polite"></div>
+  <aside class="notice">امنیت حساب شما مهم است: کد ورود و رمز دومرحله‌ای تلگرام را در این صفحه یا برای پشتیبانی ارسال نکنید. این نسخه فقط پیش‌نمایش رابط کاربری است و هنوز به تلگرام یا سرور متصل نیست.</aside>
+  <footer>PULSE-SELFBOT · پیش‌نمایش رابط اتصال</footer>
+</main>
+<script>
+function showInfo(mode){
+ const box=document.getElementById('message');
+ box.style.display='block';
+ box.textContent=mode==='automatic'
+ ? 'راه‌اندازی خودکار انتخاب شد. اتصال واقعی پس از پیاده‌سازی روش امن و رسمی احراز هویت فعال خواهد شد؛ در این نسخه هنوز اتصال انجام نمی‌شود.'
+ : 'راهنمای دستی در مرحله بعد اضافه می‌شود. در هیچ مرحله‌ای کد ورود یا رمز دومرحله‌ای خود را در اختیار سایت یا افراد دیگر قرار ندهید.';
+}
+</script>
+</body>
+</html>
