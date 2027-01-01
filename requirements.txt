@@ -1,2 +1,2 @@
-# Initial runtime check uses only the Python standard library.
-# Add project dependencies after the Telegram connection design is finalized.
+pydantic-settings>=2.6,<3
+pytest>=8,<9

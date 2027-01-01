@@ -1,21 +1,14 @@
-# PULSE-SELFBOT
+# PULSE Soroush
 
-Initial Python runtime scaffold for testing deployment on EthioDeploy.
+Modular foundation for a Soroush group-management project.
 
-## Start command
+## Current scope
+- Modular application layout and configuration.
+- Group ownership and settings isolated by group ID.
+- Database, moderation, and audit boundaries.
+- Soroush transport intentionally disabled until official API details and permissions are verified.
 
-```bash
-python bot.py
-```
+## Run
+Copy `.env.example` to `.env`, install dependencies with `pip install -r requirements.txt`, then run `python main.py`.
 
-## Current status
-
-- Basic Python worker startup and graceful shutdown.
-- Configuration is read from environment variables.
-- Telegram account connection and management features are not configured yet.
-
-## Security
-
-- Never commit Telegram login codes, passwords, session files, API keys, or session strings.
-- Keep any future secrets in the hosting provider's encrypted environment variables.
-- Do not share account credentials in chat.
+This scaffold does not log into personal accounts, join groups, or perform moderation actions.
